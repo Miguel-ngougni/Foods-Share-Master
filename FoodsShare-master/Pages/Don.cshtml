@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodShare</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #7B8E7B;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #B0B2B0;
+            padding: 10px 20px;
+        }
+
+        header img {
+            height: 50px;
+        }
+
+        header nav a {
+            text-decoration: none;
+            color: black;
+            margin: 0 15px;
+            font-size: 18px;
+        }
+
+        .main-content {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .main-content h1 {
+            font-size: 36px;
+            margin-bottom: 30px;
+        }
+
+        .main-content .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            justify-items: center;
+        }
+
+        .content-item {
+            position: relative;
+            width: 300px;
+            height: 200px;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .content-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .content-item .description {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80%;
+            background-color: rgba(0, 0, 0, 0.6);
+            color: white;
+            font-size: 14px;
+            text-align: center;
+            padding: 10px;
+            border-radius: 50%;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #B0B2B0;
+            padding: 10px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        footer a {
+            text-decoration: none;
+            color: black;
+            margin: 0 10px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="foodshare_logo.png" alt="FoodShare Logo">
+        <nav>
+            <a href="#">Accueil</a>
+            <a href="#">Dons</a>
+            <a href="#">Associations</a>
+            <a href="#">A Propos</a>
+        </nav>
+    </header>
+
+    <div class="main-content">
+        <h1>Nos offres de dons</h1>
+        <div class="content-grid">
+            <div class="content-item">
+                <img src="don1.jpg" alt="Offre 1">
+                <div class="description">Description de l'offre 1.</div>
+            </div>
+            <div class="content-item">
+                <img src="don2.jpg" alt="Offre 2">
+                <div class="description">Description de l'offre 2.</div>
+            </div>
+            <div class="content-item">
+                <img src="don3.jpg" alt="Offre 3">
+                <div class="description">Description de l'offre 3.</div>
+            </div>
+            <div class="content-item">
+                <img src="don4.jpg" alt="Offre 4">
+                <div class="description">Description de l'offre 4.</div>
+            </div>
+            <div class="content-item">
+                <img src="don5.jpg" alt="Offre 5">
+                <div class="description">Description de l'offre 5.</div>
+            </div>
+            <div class="content-item">
+                <img src="don6.jpg" alt="Offre 6">
+                <div class="description">Description de l'offre 6.</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <a href="#">A Propos</a>
+        <span>|</span>
+        <a href="#">Contact</a>
+    </footer>
+</body>
+</html>
